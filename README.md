@@ -107,7 +107,6 @@ Throughout my career, I have worked on various application domains, including **
 
 ## 🏗️ Architecture & 🛠 Technical Skills
 
-## 🛠 Technical Skills
 
 ### Languages & Platforms
 
