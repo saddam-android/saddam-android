@@ -17,7 +17,7 @@ Passionate about writing clean, reusable, testable code and delivering high-qual
 
 I specialize in native Android development using Kotlin and Java, with strong expertise in modern Android architecture, application design, performance optimization, and end-to-end feature delivery.
 
-Throughout my career, I have worked on various application domains, including ** OTT, healthcare, banking, fitness, B2B, B2C, e-commerce, Telecommunication, Chat, Taxi, and enterprise solutions, collaborating with cross-functional teams ** to deliver reliable and maintainable mobile applications.
+Throughout my career, I have worked on various application domains, including **OTT, healthcare, banking, fitness, B2B, B2C, e-commerce, Telecommunication, Chat, Taxi**, and enterprise solutions, collaborating with cross-functional teams ** to deliver reliable and maintainable mobile applications.
 
 **My core expertise includes:**
 
