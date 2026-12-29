@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Saddam
 
-### 🚀 Senior Android Developer | Kotlin | Java | Jetpack Compose | Mobile Application Engineering
+### 🚀 Senior Android Developer | 9+ Years | Kotlin | Jetpack Compose | MVP, MVVM, MVI | RxJava2| Dagger2, Hilt| Clean Architecture | Coroutines | Flow |JUnit, MockK, Espresso| CMP| Scalable & High-Performance Apps | Technical Leadership | End-to-End Ownership
 
 Senior Android Developer with 9.4+ years of experience designing, developing, and delivering scalable, secure, and high-performance native Android applications.
 Experienced in modern Android development, application architecture, technical leadership, performance optimization, API integrations, and building maintainable mobile solutions.
