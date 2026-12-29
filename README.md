@@ -2,10 +2,6 @@
 
 ### 🚀 Senior Android Developer | 9+ Years | Kotlin | Jetpack Compose | MVP, MVVM, MVI | RxJava2| Dagger2, Hilt| Clean Architecture | Coroutines | Flow |JUnit, MockK, Espresso| CMP| Scalable & High-Performance Apps | Technical Leadership | End-to-End Ownership
 
-Senior Android Developer with 9.4+ years of experience designing, developing, and delivering scalable, secure, and high-performance native Android applications.
-Experienced in modern Android development, application architecture, technical leadership, performance optimization, API integrations, and building maintainable mobile solutions.
-Passionate about writing clean, reusable, testable code and delivering high-quality mobile applications using modern Android technologies and engineering best practices.
-
 📍 Bangalore, India  
 💼 Open to opportunities | India | UAE | Saudi Arabia | Europe  
 📧 [ansarideveloper88@gmail.com](mailto:ansarideveloper88@gmail.com)  
@@ -15,7 +11,9 @@ Passionate about writing clean, reusable, testable code and delivering high-qual
 
 ## 🧠 About Me
 
-I am a **Senior Android Developer with 9.4+ years of experience** building scalable, high-performance, and user-centric Android applications across enterprise and consumer-facing domains.
+I am a **Senior Android Developer with 9.4+ years of experience** designing, developing, and delivering scalable, secure, and high-performance native Android applications.
+Experienced in modern Android development, application architecture, technical leadership, performance optimization, API integrations, and building maintainable mobile solutions.
+Passionate about writing clean, reusable, testable code and delivering high-quality mobile applications using modern Android technologies and engineering best practices.
 
 I specialize in native Android development using Kotlin and Java, with strong expertise in modern Android architecture, application design, performance optimization, and end-to-end feature delivery.
 
